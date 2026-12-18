@@ -1,0 +1,20 @@
+{
+  "name": "Utasa Desk",
+  "short_name": "Desk",
+  "description": "Grant course packages and track subscriptions.",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a16",
+  "theme_color": "#0a0a16",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Send a package", "url": "../index.html#send", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Records", "url": "../index.html#records", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
